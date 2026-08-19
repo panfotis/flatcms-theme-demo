@@ -1,0 +1,9 @@
+# Demo theme globals. Local paths are inlined; https:// entries become real
+# <link> tags. Google Fonts serves per-browser CSS, so no stable SRI exists
+# for it — doctor's missing-integrity warning is expected and accepted here.
+css:
+  - 'https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap'
+  - assets/css/site.css
+
+js:
+  - assets/js/site.js

@@ -1,0 +1,31 @@
+label: Header
+description: The logo and the menu, on every page of the site.
+
+# The menu itself is not a field. Its labels and its order come from each page's
+# `nav:` key, which is developer-owned like every other structural key — so a
+# client cannot rename or reorder the navigation from here. What they can change
+# is the logo, which is the part that is genuinely theirs.
+fields:
+  logo:
+    type: image
+    label: Logo
+    hint: Empty = the site name is shown as text.
+
+  # Read aloud by a screen reader to tell the two navigations apart, so it has
+  # to be in the language of the page — and _header.yml is per language, which
+  # makes that free. `editable: false` for the same reason `hero.align` is: it
+  # is a developer's decision, not copy, and the client changing it silently
+  # breaks a page nobody sighted would notice.
+  nav_label:
+    type: text
+    label: Menu label (screen reader)
+    editable: false
+    max: 40
+    default: Main navigation
+
+  lang_label:
+    type: text
+    label: Language switcher label (screen reader)
+    editable: false
+    max: 40
+    default: Language

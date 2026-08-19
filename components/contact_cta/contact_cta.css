@@ -1,0 +1,7 @@
+.contact-cta{padding:72px 0;background:var(--lime)}
+.contact-cta ul{list-style:none;padding:0;margin:0;display:grid;gap:26px}
+.contact-cta li span{display:block;font-family:var(--font-mono);font-size:11px;
+  text-transform:uppercase;letter-spacing:.14em;margin-bottom:5px}
+.contact-cta li{font-weight:700;font-size:18px}
+.contact-cta a{color:var(--ink)}
+@media (min-width:700px){.contact-cta ul{grid-template-columns:repeat(3,1fr)}}

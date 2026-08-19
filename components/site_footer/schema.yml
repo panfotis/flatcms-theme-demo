@@ -1,0 +1,33 @@
+label: Footer
+description: The bottom of every page — text and links.
+
+fields:
+  # The copyright line is built by the template from the current year and the
+  # site name, so nobody has to remember to change it in January. This is the
+  # line beside it: address, VAT number, opening hours — whatever this client
+  # actually publishes.
+  note:
+    type: textarea
+    label: Footer text
+    max: 200
+    hint: E.g. an address, a VAT number or opening hours. One or two lines.
+
+  # A repeater, so social profiles and a privacy-policy link are rows the
+  # client adds and removes — not blocks. `url` accepts an absolute address, a
+  # site-relative path, mailto: and tel:, and nothing else.
+  links:
+    type: list
+    label: Links
+    max: 10
+    item_label: label
+    hint: Social profiles, or pages like terms of use. The client adds and removes rows.
+    fields:
+      label:
+        type: text
+        label: Text
+        max: 40
+        required: true
+      url:
+        type: url
+        label: URL
+        placeholder: https://instagram.com/…
