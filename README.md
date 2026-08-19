@@ -11,6 +11,8 @@ black header and footer, a lime hero, heavy uppercase display type (Archivo,
 via Google Fonts) and pastel feature cards. The design source lives in
 `demo.pen` ([Pencil](https://pencil.dev)) if you want to tweak before you code.
 
+![The demo home page](screenshot.jpg)
+
 A theme is a starting point, not a dependency: you clone it, delete its git
 history, and it is yours. There is nothing to update from upstream — every
 site rewrites the components it uses, and that is the intended workflow.
