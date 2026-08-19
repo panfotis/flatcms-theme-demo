@@ -1,5 +1,1905 @@
 {
-  "version": "2.17",
-  "children": [],
-  "fileToken": "1aa966de-7580-4b25-a440-22b095932121"
+ "version": "2.17",
+ "variables": {
+  "ink": {
+   "type": "color",
+   "value": "#0D0D0D"
+  },
+  "lime": {
+   "type": "color",
+   "value": "#C8F04F"
+  },
+  "paper": {
+   "type": "color",
+   "value": "#FFFFFF"
+  },
+  "muted": {
+   "type": "color",
+   "value": "#4A4F57"
+  },
+  "lilac": {
+   "type": "color",
+   "value": "#C9B8F0"
+  },
+  "sky": {
+   "type": "color",
+   "value": "#A8DCF5"
+  },
+  "peach": {
+   "type": "color",
+   "value": "#F8C471"
+  },
+  "mint": {
+   "type": "color",
+   "value": "#7DE8C3"
+  },
+  "lemon": {
+   "type": "color",
+   "value": "#F7DC4E"
+  },
+  "rose": {
+   "type": "color",
+   "value": "#F5A8C7"
+  },
+  "font-display": {
+   "type": "string",
+   "value": "Archivo"
+  },
+  "font-body": {
+   "type": "string",
+   "value": "Inter"
+  },
+  "font-mono": {
+   "type": "string",
+   "value": "JetBrains Mono"
+  }
+ },
+ "children": [
+  {
+   "type": "frame",
+   "id": "O6OBc",
+   "x": 0,
+   "y": 0,
+   "name": "Home",
+   "clip": true,
+   "width": 1440,
+   "fill": "$paper",
+   "layout": "vertical",
+   "children": [
+    {
+     "type": "frame",
+     "id": "oMqaE",
+     "name": "Header",
+     "width": "fill_container",
+     "fill": "$ink",
+     "padding": [
+      20,
+      48
+     ],
+     "justifyContent": "space_between",
+     "alignItems": "center",
+     "children": [
+      {
+       "type": "text",
+       "id": "vcamA",
+       "name": "Brand",
+       "fill": "#FFFFFF",
+       "content": "DOPAMINE FLATCMS",
+       "fontFamily": "$font-display",
+       "fontSize": 16,
+       "fontWeight": "800",
+       "letterSpacing": 1
+      },
+      {
+       "type": "frame",
+       "id": "pICBG",
+       "name": "Nav",
+       "gap": 28,
+       "alignItems": "center",
+       "children": [
+        {
+         "type": "text",
+         "id": "i3XMQS",
+         "name": "Nav HOME",
+         "fill": "#FFFFFF",
+         "content": "HOME",
+         "fontFamily": "$font-body",
+         "fontSize": 12,
+         "fontWeight": "700",
+         "letterSpacing": 1.2
+        },
+        {
+         "type": "text",
+         "id": "hHjms",
+         "name": "Nav ABOUT",
+         "fill": "#FFFFFF",
+         "content": "ABOUT",
+         "fontFamily": "$font-body",
+         "fontSize": 12,
+         "fontWeight": "700",
+         "letterSpacing": 1.2
+        },
+        {
+         "type": "text",
+         "id": "sy10c",
+         "name": "Nav CONTACT",
+         "fill": "#FFFFFF",
+         "content": "CONTACT",
+         "fontFamily": "$font-body",
+         "fontSize": 12,
+         "fontWeight": "700",
+         "letterSpacing": 1.2
+        },
+        {
+         "type": "text",
+         "id": "O49W1",
+         "name": "Lang",
+         "fill": "#9BA1A8",
+         "content": "EN / EL",
+         "fontFamily": "$font-body",
+         "fontSize": 12,
+         "fontWeight": "500",
+         "letterSpacing": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "q0ZDOh",
+     "name": "Hero",
+     "width": "fill_container",
+     "fill": "$lime",
+     "layout": "vertical",
+     "gap": 28,
+     "padding": [
+      88,
+      48
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "id": "lam2L",
+       "name": "Title row",
+       "gap": 12,
+       "alignItems": "end",
+       "children": [
+        {
+         "type": "text",
+         "id": "OqDP0",
+         "name": "H1",
+         "fill": "$ink",
+         "content": "DOPAMINE FLATCMS",
+         "lineHeight": 1,
+         "fontFamily": "$font-display",
+         "fontSize": 92,
+         "fontWeight": "900",
+         "letterSpacing": -2
+        },
+        {
+         "type": "text",
+         "id": "cuAes",
+         "name": "Version",
+         "fill": "$ink",
+         "content": "v0.1.1",
+         "fontFamily": "$font-mono",
+         "fontSize": 14,
+         "fontWeight": "500"
+        }
+       ]
+      },
+      {
+       "type": "text",
+       "id": "L3ydVC",
+       "name": "Tagline",
+       "fill": "$ink",
+       "content": "JUST FILES. JUST WORKS.",
+       "fontFamily": "$font-display",
+       "fontSize": 38,
+       "fontWeight": "900",
+       "letterSpacing": 0.5
+      },
+      {
+       "type": "text",
+       "id": "f2ltRy",
+       "name": "Lede",
+       "fill": "$ink",
+       "textGrowth": "fixed-width",
+       "width": 760,
+       "content": "No database. No build step. No setup. A page is a file, a section is a folder — and the panel builds itself.",
+       "lineHeight": 1.5,
+       "fontFamily": "$font-body",
+       "fontSize": 18,
+       "fontWeight": "500"
+      },
+      {
+       "type": "frame",
+       "id": "QpMTs",
+       "name": "CTA row",
+       "gap": 14,
+       "alignItems": "center",
+       "children": [
+        {
+         "type": "frame",
+         "id": "DTAum",
+         "name": "CTA",
+         "fill": "$ink",
+         "cornerRadius": 999,
+         "padding": [
+          14,
+          28
+         ],
+         "children": [
+          {
+           "type": "text",
+           "id": "I68rd",
+           "name": "CTA label",
+           "fill": "$lime",
+           "content": "GET STARTED",
+           "fontFamily": "$font-display",
+           "fontSize": 14,
+           "fontWeight": "800",
+           "letterSpacing": 1.5
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "id": "H4kD5",
+         "name": "GitHub pill",
+         "fill": "$lemon",
+         "cornerRadius": 999,
+         "stroke": "$ink",
+         "strokeWidth": 2,
+         "gap": 9,
+         "padding": [
+          12,
+          24
+         ],
+         "alignItems": "center",
+         "children": [
+          {
+           "type": "icon",
+           "id": "CV9As",
+           "name": "GitHub icon",
+           "width": 18,
+           "height": 18,
+           "icon": "github-logo",
+           "library": "phosphor",
+           "fill": "$ink"
+          },
+          {
+           "type": "text",
+           "id": "DcI1L",
+           "name": "GitHub label",
+           "fill": "$ink",
+           "content": "GITHUB",
+           "fontFamily": "$font-display",
+           "fontSize": 14,
+           "fontWeight": "800",
+           "letterSpacing": 1.5
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "uEA45",
+     "name": "Intro",
+     "width": "fill_container",
+     "layout": "vertical",
+     "gap": 20,
+     "padding": [
+      72,
+      48
+     ],
+     "alignItems": "center",
+     "children": [
+      {
+       "type": "text",
+       "id": "kiAW3",
+       "name": "Intro copy",
+       "fill": "$ink",
+       "textGrowth": "fixed-width",
+       "width": 720,
+       "content": "Write a YAML file. Get a page. That's it. Copy a folder, get a component. The admin panel reads your schema and builds itself — nothing to configure, nothing to install, nothing to update at 2am.",
+       "lineHeight": 1.6,
+       "fontFamily": "$font-body",
+       "fontSize": 19
+      },
+      {
+       "type": "text",
+       "id": "jmziY",
+       "name": "Intro bold",
+       "fill": "$ink",
+       "textGrowth": "fixed-width",
+       "width": 720,
+       "content": "Structure is yours. Content is theirs. Nothing breaks.",
+       "lineHeight": 1.6,
+       "fontFamily": "$font-body",
+       "fontSize": 19,
+       "fontWeight": "700"
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "aBMMl",
+     "name": "Scope",
+     "width": "fill_container",
+     "layout": "vertical",
+     "padding": [
+      8,
+      48,
+      40,
+      48
+     ],
+     "alignItems": "center",
+     "children": [
+      {
+       "type": "frame",
+       "id": "mcSrF",
+       "name": "Scope box",
+       "width": 760,
+       "fill": "$ink",
+       "cornerRadius": 10,
+       "layout": "vertical",
+       "gap": 10,
+       "padding": [
+        28,
+        32
+       ],
+       "children": [
+        {
+         "type": "text",
+         "id": "JgF4f",
+         "name": "Scope title",
+         "fill": "$lime",
+         "content": "ALL THE CMS YOUR CLIENT NEEDS. NONE OF THE BLOAT.",
+         "fontFamily": "$font-mono",
+         "fontSize": 15,
+         "fontWeight": "700",
+         "letterSpacing": 0.5
+        },
+        {
+         "type": "text",
+         "id": "F9HBC",
+         "name": "Scope line",
+         "fill": "#D8DCE0",
+         "textGrowth": "fixed-width",
+         "width": "fill_container",
+         "content": "They edit text, images and content in a clean panel — you skip the database, the plugins and the update treadmill. Built for small sites, 3 to 15 pages. Need a blog, a shop, user accounts? That's a job for a full CMS — this isn't one, on purpose.",
+         "lineHeight": 1.6,
+         "fontFamily": "$font-mono",
+         "fontSize": 13,
+         "fontWeight": "normal"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "VJxY8",
+     "name": "Features",
+     "width": "fill_container",
+     "layout": "vertical",
+     "gap": 28,
+     "padding": [
+      48,
+      48,
+      80,
+      48
+     ],
+     "children": [
+      {
+       "type": "text",
+       "id": "E9YTq",
+       "name": "Features heading",
+       "fill": "$ink",
+       "content": "WHAT YOU GET",
+       "fontFamily": "$font-display",
+       "fontSize": 34,
+       "fontWeight": "900",
+       "letterSpacing": 0.5
+      },
+      {
+       "type": "frame",
+       "id": "B9K2TV",
+       "name": "Grid",
+       "width": "fill_container",
+       "layout": "vertical",
+       "gap": 20,
+       "children": [
+        {
+         "type": "frame",
+         "id": "vjNAn",
+         "name": "Row 1",
+         "width": "fill_container",
+         "gap": 20,
+         "children": [
+          {
+           "type": "frame",
+           "id": "G36nA",
+           "name": "Card NO DATABASE",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$lilac",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "xsUlN",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "hp3Ka",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "NO DATABASE",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "gGDzt",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "One page = one file, versioned in Git.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "xzOLG",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "XlhEU",
+               "name": "Chip yaml",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "om2N4",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "yaml",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              },
+              {
+               "type": "frame",
+               "id": "whldY",
+               "name": "Chip git",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "J2baj",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "git",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "type": "frame",
+           "id": "Q7jw4",
+           "name": "Card SCHEMA-DRIVEN PANEL",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$sky",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "zK7xy",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "o4pSKR",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "SCHEMA-DRIVEN PANEL",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "aixhF",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "The admin builds itself from each component's schema.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "JjyIh",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "AJshP",
+               "name": "Chip schema.yml",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "Map4t",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "schema.yml",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "type": "frame",
+           "id": "S6PYg",
+           "name": "Card COMPONENTS",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$peach",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "SJg68",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "CzJm3",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "COMPONENTS",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "HXt0i",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "Copy a folder, get a section. No registration step.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "n6zqg",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "gNhoP",
+               "name": "Chip schema + twig",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "jWj9D",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "schema + twig",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "id": "XaOy3",
+         "name": "Row 2",
+         "width": "fill_container",
+         "gap": 20,
+         "children": [
+          {
+           "type": "frame",
+           "id": "cuego",
+           "name": "Card CLOUDFLARE ACCESS",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$mint",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "e1okST",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "YSAjo",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "CLOUDFLARE ACCESS",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "f7N0pS",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "No passwords to lose — log in with your team's email.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "LZQ7g",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "ILwPm",
+               "name": "Chip zero-trust",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "gx2Mh",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "zero-trust",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "type": "frame",
+           "id": "no2DP",
+           "name": "Card MEDIA ON R2 + CDN",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$lemon",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "QU4hA",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "o5GRru",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "MEDIA ON R2 + CDN",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "KgPlV",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "Uploads live on Cloudflare R2 and are served as responsive WebP, resized on the fly.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "fHJ3N",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "gNGjS",
+               "name": "Chip r2",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "HmgCr",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "r2",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              },
+              {
+               "type": "frame",
+               "id": "b3yfH",
+               "name": "Chip webp",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "zaodk",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "webp",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "type": "frame",
+           "id": "VgwDF",
+           "name": "Card REVISIONS",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$rose",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "s9fMcM",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "yA0h0",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "REVISIONS",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "EICYH",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "Every save keeps a version you can restore.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "tIZHM",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "RpwxF",
+               "name": "Chip restore",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "G1xHXx",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "restore",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "id": "YXUsa",
+         "name": "Row 3",
+         "width": "fill_container",
+         "gap": 20,
+         "children": [
+          {
+           "type": "frame",
+           "id": "umMuk",
+           "name": "Card FORMS",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$lime",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "ld8ZP",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "j9txy",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "FORMS",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "o8H7U",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "CSRF, honeypot, optional Turnstile. Stored and mailed.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "zUGxd",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "mJ8d3",
+               "name": "Chip honeypot",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "M3ZQR",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "honeypot",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "type": "frame",
+           "id": "Cfmun",
+           "name": "Card MULTILINGUAL",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$lilac",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "BVVRL",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "Oekgu",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "MULTILINGUAL",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "cRX51",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "Per-language slugs: /contact and /el/epikoinonia.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "U63B1H",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "S2tNM",
+               "name": "Chip el",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "O4xoK",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "el",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              },
+              {
+               "type": "frame",
+               "id": "w2bmg",
+               "name": "Chip en",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "LlGBP",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "en",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "type": "frame",
+           "id": "nWtry",
+           "name": "Card FAST BY DEFAULT",
+           "width": "fill_container",
+           "height": 176,
+           "fill": "$sky",
+           "cornerRadius": 10,
+           "layout": "vertical",
+           "padding": 24,
+           "justifyContent": "space_between",
+           "children": [
+            {
+             "type": "frame",
+             "id": "Oh8bQ",
+             "name": "Card top",
+             "width": "fill_container",
+             "layout": "vertical",
+             "gap": 8,
+             "children": [
+              {
+               "type": "text",
+               "id": "T8zXO",
+               "name": "Card title",
+               "fill": "$ink",
+               "content": "FAST BY DEFAULT",
+               "fontFamily": "$font-display",
+               "fontSize": 16,
+               "fontWeight": "800",
+               "letterSpacing": 0.5
+              },
+              {
+               "type": "text",
+               "id": "XsAu9",
+               "name": "Card body",
+               "fill": "$ink",
+               "textGrowth": "fixed-width",
+               "width": "fill_container",
+               "content": "No queries, no runtime bloat — and full-page CDN caching when Cloudflare sits in front.",
+               "lineHeight": 1.5,
+               "fontFamily": "$font-body",
+               "fontSize": 13.5
+              }
+             ]
+            },
+            {
+             "type": "frame",
+             "id": "FW2Fz",
+             "name": "Chips",
+             "gap": 6,
+             "children": [
+              {
+               "type": "frame",
+               "id": "ODRxz",
+               "name": "Chip no build",
+               "fill": "$ink",
+               "cornerRadius": 4,
+               "padding": [
+                5,
+                9
+               ],
+               "children": [
+                {
+                 "type": "text",
+                 "id": "d56jBE",
+                 "name": "Chip label",
+                 "fill": "#FFFFFF",
+                 "content": "no build",
+                 "fontFamily": "$font-mono",
+                 "fontSize": 11,
+                 "fontWeight": "500"
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "JNtun",
+     "name": "Text Image",
+     "width": "fill_container",
+     "gap": 48,
+     "padding": [
+      64,
+      48
+     ],
+     "alignItems": "center",
+     "children": [
+      {
+       "type": "frame",
+       "id": "QGLCK",
+       "name": "TI copy",
+       "width": "fill_container",
+       "layout": "vertical",
+       "gap": 14,
+       "children": [
+        {
+         "type": "text",
+         "id": "N5EML",
+         "name": "TI heading",
+         "fill": "$ink",
+         "textGrowth": "fixed-width",
+         "width": "fill_container",
+         "content": "THE CLIENT EDITS ONLY TEXT",
+         "lineHeight": 1.15,
+         "fontFamily": "$font-display",
+         "fontSize": 30,
+         "fontWeight": "900",
+         "letterSpacing": 0.5
+        },
+        {
+         "type": "text",
+         "id": "TN6wy",
+         "name": "TI body",
+         "fill": "$muted",
+         "textGrowth": "fixed-width",
+         "width": "fill_container",
+         "content": "There is no \"add section\" button. No drag & drop. The client sees the fields you give them — nothing else. The page you designed stays the page you designed.",
+         "lineHeight": 1.6,
+         "fontFamily": "$font-body",
+         "fontSize": 16,
+         "fontWeight": "normal"
+        }
+       ]
+      },
+      {
+       "type": "rectangle",
+       "cornerRadius": 10,
+       "id": "Dussp",
+       "name": "TI image",
+       "metadata": {
+        "type": "unsplash",
+        "username": "internethillary",
+        "link": "https://unsplash.com/@internethillary",
+        "author": "Hillary Black"
+       },
+       "fill": {
+        "type": "image",
+        "enabled": true,
+        "url": "https://images.unsplash.com/photo-1636485042866-2ad68762c1ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODcxNzE1ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+        "mode": "fill"
+       },
+       "width": 600,
+       "height": 380
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "L3WT3Z",
+     "name": "FAQ",
+     "width": "fill_container",
+     "layout": "vertical",
+     "padding": [
+      64,
+      48
+     ],
+     "children": [
+      {
+       "type": "frame",
+       "id": "I1avM0",
+       "name": "FAQ head wrap",
+       "padding": [
+        0,
+        0,
+        24,
+        0
+       ],
+       "children": [
+        {
+         "type": "text",
+         "id": "ZS5d0",
+         "name": "FAQ heading",
+         "fill": "$ink",
+         "content": "FREQUENTLY ASKED",
+         "fontFamily": "$font-display",
+         "fontSize": 30,
+         "fontWeight": "900",
+         "letterSpacing": 0.5
+        }
+       ]
+      },
+      {
+       "type": "rectangle",
+       "id": "otCrY",
+       "name": "Divider",
+       "fill": "#E0E3E8",
+       "width": "fill_container",
+       "height": 1
+      },
+      {
+       "type": "frame",
+       "id": "Pee77",
+       "name": "FAQ row",
+       "width": "fill_container",
+       "padding": [
+        20,
+        0
+       ],
+       "justifyContent": "space_between",
+       "alignItems": "center",
+       "children": [
+        {
+         "type": "text",
+         "id": "YUEhV",
+         "name": "Q",
+         "fill": "$ink",
+         "content": "Can the client break the page?",
+         "fontFamily": "$font-body",
+         "fontSize": 17,
+         "fontWeight": "600"
+        },
+        {
+         "type": "icon",
+         "id": "e8NIMf",
+         "name": "Plus",
+         "width": 20,
+         "height": 20,
+         "icon": "plus",
+         "library": "lucide",
+         "fill": "$muted"
+        }
+       ]
+      },
+      {
+       "type": "rectangle",
+       "id": "uLObn",
+       "name": "Divider",
+       "fill": "#E0E3E8",
+       "width": "fill_container",
+       "height": 1
+      },
+      {
+       "type": "frame",
+       "id": "ZM9EJ",
+       "name": "FAQ row",
+       "width": "fill_container",
+       "padding": [
+        20,
+        0
+       ],
+       "justifyContent": "space_between",
+       "alignItems": "center",
+       "children": [
+        {
+         "type": "text",
+         "id": "R2x7S",
+         "name": "Q",
+         "fill": "$ink",
+         "content": "Does it need a database?",
+         "fontFamily": "$font-body",
+         "fontSize": 17,
+         "fontWeight": "600"
+        },
+        {
+         "type": "icon",
+         "id": "NOtQL",
+         "name": "Plus",
+         "width": 20,
+         "height": 20,
+         "icon": "plus",
+         "library": "lucide",
+         "fill": "$muted"
+        }
+       ]
+      },
+      {
+       "type": "rectangle",
+       "id": "VHDcN",
+       "name": "Divider",
+       "fill": "#E0E3E8",
+       "width": "fill_container",
+       "height": 1
+      },
+      {
+       "type": "frame",
+       "id": "Y5XrL",
+       "name": "FAQ row",
+       "width": "fill_container",
+       "padding": [
+        20,
+        0
+       ],
+       "justifyContent": "space_between",
+       "alignItems": "center",
+       "children": [
+        {
+         "type": "text",
+         "id": "BmrL0",
+         "name": "Q",
+         "fill": "$ink",
+         "content": "Are the forms spam-protected?",
+         "fontFamily": "$font-body",
+         "fontSize": 17,
+         "fontWeight": "600"
+        },
+        {
+         "type": "icon",
+         "id": "IuGIF",
+         "name": "Plus",
+         "width": 20,
+         "height": 20,
+         "icon": "plus",
+         "library": "lucide",
+         "fill": "$muted"
+        }
+       ]
+      },
+      {
+       "type": "rectangle",
+       "id": "iJ93s",
+       "name": "Divider",
+       "fill": "#E0E3E8",
+       "width": "fill_container",
+       "height": 1
+      },
+      {
+       "type": "frame",
+       "id": "e5xJT",
+       "name": "FAQ row",
+       "width": "fill_container",
+       "padding": [
+        20,
+        0
+       ],
+       "justifyContent": "space_between",
+       "alignItems": "center",
+       "children": [
+        {
+         "type": "text",
+         "id": "pRMth",
+         "name": "Q",
+         "fill": "$ink",
+         "content": "What if the client deletes something by mistake?",
+         "fontFamily": "$font-body",
+         "fontSize": 17,
+         "fontWeight": "600"
+        },
+        {
+         "type": "icon",
+         "id": "b2A6G",
+         "name": "Plus",
+         "width": 20,
+         "height": 20,
+         "icon": "plus",
+         "library": "lucide",
+         "fill": "$muted"
+        }
+       ]
+      },
+      {
+       "type": "rectangle",
+       "id": "SdhSA",
+       "name": "Divider",
+       "fill": "#E0E3E8",
+       "width": "fill_container",
+       "height": 1
+      },
+      {
+       "type": "frame",
+       "id": "izwG9",
+       "name": "FAQ row",
+       "width": "fill_container",
+       "padding": [
+        20,
+        0
+       ],
+       "justifyContent": "space_between",
+       "alignItems": "center",
+       "children": [
+        {
+         "type": "text",
+         "id": "DeZWi",
+         "name": "Q",
+         "fill": "$ink",
+         "content": "Multiple languages?",
+         "fontFamily": "$font-body",
+         "fontSize": 17,
+         "fontWeight": "600"
+        },
+        {
+         "type": "icon",
+         "id": "rGLSH",
+         "name": "Plus",
+         "width": 20,
+         "height": 20,
+         "icon": "plus",
+         "library": "lucide",
+         "fill": "$muted"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "eJUe6",
+     "name": "Gallery",
+     "width": "fill_container",
+     "layout": "vertical",
+     "gap": 24,
+     "padding": [
+      64,
+      48
+     ],
+     "children": [
+      {
+       "type": "text",
+       "id": "w5ZwH",
+       "name": "Gallery heading",
+       "fill": "$ink",
+       "content": "OUR WORK",
+       "fontFamily": "$font-display",
+       "fontSize": 30,
+       "fontWeight": "900",
+       "letterSpacing": 0.5
+      },
+      {
+       "type": "frame",
+       "id": "oo2Jk",
+       "name": "Gallery row",
+       "width": "fill_container",
+       "gap": 16,
+       "children": [
+        {
+         "type": "rectangle",
+         "cornerRadius": 10,
+         "id": "afzUQ",
+         "name": "Photo mountain landscape",
+         "metadata": {
+          "type": "unsplash",
+          "username": "jasonblackeye",
+          "link": "https://unsplash.com/@jasonblackeye",
+          "author": "Jason Mavrommatis"
+         },
+         "fill": {
+          "type": "image",
+          "enabled": true,
+          "url": "https://images.unsplash.com/photo-1503601350100-26336a6beda2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODcxNzE2MDB8&ixlib=rb-4.1.0&q=80&w=1080",
+          "mode": "fill"
+         },
+         "width": "fill_container",
+         "height": 250
+        },
+        {
+         "type": "rectangle",
+         "cornerRadius": 10,
+         "id": "cqfva",
+         "name": "Photo aerial coastline",
+         "metadata": {
+          "type": "unsplash",
+          "username": "atyr",
+          "link": "https://unsplash.com/@atyr",
+          "author": "Artur Ament"
+         },
+         "fill": {
+          "type": "image",
+          "enabled": true,
+          "url": "https://images.unsplash.com/photo-1749996676201-904052362506?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODcxNzE2MDF8&ixlib=rb-4.1.0&q=80&w=1080",
+          "mode": "fill"
+         },
+         "width": "fill_container",
+         "height": 250
+        },
+        {
+         "type": "rectangle",
+         "cornerRadius": 10,
+         "id": "Yt1Cz",
+         "name": "Photo forest fog",
+         "metadata": {
+          "type": "unsplash",
+          "username": "alenavavrdova",
+          "link": "https://unsplash.com/@alenavavrdova",
+          "author": "Alena Vavrdova"
+         },
+         "fill": {
+          "type": "image",
+          "enabled": true,
+          "url": "https://images.unsplash.com/photo-1683814681924-abecfa398b30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODcxNzE2MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+          "mode": "fill"
+         },
+         "width": "fill_container",
+         "height": 250
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "JId4T",
+     "name": "Video",
+     "width": "fill_container",
+     "layout": "vertical",
+     "gap": 24,
+     "padding": [
+      64,
+      48
+     ],
+     "children": [
+      {
+       "type": "text",
+       "id": "ASazI",
+       "name": "Video heading",
+       "fill": "$ink",
+       "content": "SEE HOW IT WORKS",
+       "fontFamily": "$font-display",
+       "fontSize": 30,
+       "fontWeight": "900",
+       "letterSpacing": 0.5
+      },
+      {
+       "type": "frame",
+       "id": "pAVA7",
+       "name": "Video facade",
+       "clip": true,
+       "width": "fill_container",
+       "height": 560,
+       "fill": "$ink",
+       "cornerRadius": 10,
+       "justifyContent": "center",
+       "alignItems": "center",
+       "children": [
+        {
+         "type": "frame",
+         "id": "HX8r4",
+         "name": "Play button",
+         "width": 88,
+         "height": 88,
+         "fill": "$lime",
+         "cornerRadius": 999,
+         "justifyContent": "center",
+         "alignItems": "center",
+         "children": [
+          {
+           "type": "icon",
+           "id": "dxCWb",
+           "name": "Play icon",
+           "width": 36,
+           "height": 36,
+           "icon": "play",
+           "library": "lucide",
+           "fill": "$ink"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "P8jSL4",
+     "name": "Contact CTA",
+     "width": "fill_container",
+     "fill": "$lime",
+     "layout": "vertical",
+     "gap": 36,
+     "padding": [
+      72,
+      48
+     ],
+     "children": [
+      {
+       "type": "text",
+       "id": "MNpU3",
+       "name": "CTA heading",
+       "fill": "$ink",
+       "content": "TELL US WHAT YOU NEED",
+       "fontFamily": "$font-display",
+       "fontSize": 34,
+       "fontWeight": "900",
+       "letterSpacing": 0.5
+      },
+      {
+       "type": "frame",
+       "id": "AXRKO",
+       "name": "CTA columns",
+       "width": "fill_container",
+       "gap": 32,
+       "children": [
+        {
+         "type": "frame",
+         "id": "kbG9I",
+         "name": "Col PHONE",
+         "width": "fill_container",
+         "layout": "vertical",
+         "gap": 6,
+         "children": [
+          {
+           "type": "text",
+           "id": "iPwzJ",
+           "name": "Label",
+           "fill": "$ink",
+           "content": "PHONE",
+           "fontFamily": "$font-mono",
+           "fontSize": 11,
+           "fontWeight": "500",
+           "letterSpacing": 1.5
+          },
+          {
+           "type": "text",
+           "id": "FipLm",
+           "name": "Value",
+           "fill": "$ink",
+           "content": "+30 210 0000000",
+           "fontFamily": "$font-body",
+           "fontSize": 18,
+           "fontWeight": "700"
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "id": "uQclH",
+         "name": "Col EMAIL",
+         "width": "fill_container",
+         "layout": "vertical",
+         "gap": 6,
+         "children": [
+          {
+           "type": "text",
+           "id": "MbXk9",
+           "name": "Label",
+           "fill": "$ink",
+           "content": "EMAIL",
+           "fontFamily": "$font-mono",
+           "fontSize": 11,
+           "fontWeight": "500",
+           "letterSpacing": 1.5
+          },
+          {
+           "type": "text",
+           "id": "KyDZC",
+           "name": "Value",
+           "fill": "$ink",
+           "content": "hello@example.gr",
+           "fontFamily": "$font-body",
+           "fontSize": 18,
+           "fontWeight": "700"
+          }
+         ]
+        },
+        {
+         "type": "frame",
+         "id": "fGz0M",
+         "name": "Col ADDRESS",
+         "width": "fill_container",
+         "layout": "vertical",
+         "gap": 6,
+         "children": [
+          {
+           "type": "text",
+           "id": "pOfXH",
+           "name": "Label",
+           "fill": "$ink",
+           "content": "ADDRESS",
+           "fontFamily": "$font-mono",
+           "fontSize": 11,
+           "fontWeight": "500",
+           "letterSpacing": 1.5
+          },
+          {
+           "type": "text",
+           "id": "u3L5mV",
+           "name": "Value",
+           "fill": "$ink",
+           "content": "Athens, Greece",
+           "fontFamily": "$font-body",
+           "fontSize": 18,
+           "fontWeight": "700"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "frame",
+       "id": "E7ppkq",
+       "name": "CTA pill",
+       "fill": "$ink",
+       "cornerRadius": 999,
+       "padding": [
+        14,
+        28
+       ],
+       "children": [
+        {
+         "type": "text",
+         "id": "TZVry",
+         "name": "CTA pill label",
+         "fill": "$lime",
+         "content": "CONTACT US",
+         "fontFamily": "$font-display",
+         "fontSize": 14,
+         "fontWeight": "800",
+         "letterSpacing": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "frame",
+     "id": "xuwO7",
+     "name": "Footer",
+     "width": "fill_container",
+     "fill": "$ink",
+     "padding": [
+      28,
+      48
+     ],
+     "justifyContent": "space_between",
+     "alignItems": "center",
+     "children": [
+      {
+       "type": "text",
+       "id": "DW2FE",
+       "name": "Copyright",
+       "fill": "#B9BEC5",
+       "content": "© 2026 Dopamine FlatCMS — created and maintained by Fotis Panokis.",
+       "fontFamily": "$font-body",
+       "fontSize": 12,
+       "fontWeight": "normal"
+      },
+      {
+       "type": "frame",
+       "id": "A2uux",
+       "name": "Foot links",
+       "gap": 20,
+       "children": [
+        {
+         "type": "text",
+         "id": "P8xPz",
+         "name": "Link GITHUB",
+         "fill": "$lime",
+         "content": "GITHUB",
+         "fontFamily": "$font-body",
+         "fontSize": 11,
+         "fontWeight": "700",
+         "letterSpacing": 1.2
+        },
+        {
+         "type": "text",
+         "id": "EJKTh",
+         "name": "Link PACKAGIST",
+         "fill": "$lime",
+         "content": "PACKAGIST",
+         "fontFamily": "$font-body",
+         "fontSize": 11,
+         "fontWeight": "700",
+         "letterSpacing": 1.2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fileToken": "1aa966de-7580-4b25-a440-22b095932121"
 }
