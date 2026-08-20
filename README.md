@@ -20,8 +20,9 @@ site rewrites the components it uses, and that is the intended workflow.
 ## Install
 
 ```bash
-composer create-project dopamine/flatcms-skeleton my-site
+composer create-project dopamine/flatcms-skeleton my-site --no-install --ignore-platform-req=php
 cd my-site
+cp .env.example .env
 
 rm -rf theme
 git clone https://github.com/panfotis/flatcms-theme-demo theme

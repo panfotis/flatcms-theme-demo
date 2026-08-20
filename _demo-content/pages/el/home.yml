@@ -76,9 +76,9 @@ blocks:
           chips: 'zero-trust'
           color: mint
         -
-          title: 'Media σε R2 + CDN'
-          body: 'Τα uploads ζουν στο Cloudflare R2 και σερβίρονται ως responsive WebP.'
-          chips: 'r2, webp'
+          title: 'Media στο git — ή σε R2'
+          body: 'Τα uploads μπαίνουν στο git μαζί με το περιεχόμενο και σερβίρονται ως responsive WebP. Για πολλά media, ένα flag τα μεταφέρει στο Cloudflare R2.'
+          chips: 'git, r2, webp'
           color: lemon
         -
           title: 'Revisions'

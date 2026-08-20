@@ -73,9 +73,9 @@ blocks:
           chips: 'zero-trust'
           color: mint
         -
-          title: 'Media on R2 + CDN'
-          body: 'Uploads live on Cloudflare R2 and are served as responsive WebP, resized on the fly.'
-          chips: 'r2, webp'
+          title: 'Media in git — or R2'
+          body: 'Uploads are versioned in git with your content and served as responsive WebP. Media-heavy site? One flag moves them to Cloudflare R2.'
+          chips: 'git, r2, webp'
           color: lemon
         -
           title: 'Revisions'
