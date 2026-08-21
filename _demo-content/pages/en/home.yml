@@ -28,8 +28,11 @@ blocks:
         width: 0
         height: 0
       cta_label: 'Get started'
-      cta_url: epikoinonia
-      cta2_label: 'GitHub'
+      cta_url:
+        page: epikoinonia
+        url: ''
+        target: _self
+      cta2_label: GitHub
       cta2_url:
         page: ''
         url: 'https://github.com/panfotis/dopamine-flatcms'
@@ -39,7 +42,7 @@ blocks:
     id: intro
     type: prose
     fields:
-      body: '<p>Write a YAML file. Get a page. That&#039;s it. Copy a folder, get a component. The admin panel reads your schema and builds itself — nothing to configure, nothing to install, nothing to update at 2am.</p><p><strong>Structure is yours. Content is theirs. Nothing breaks.</strong></p>'
+      body: "<p>Write a YAML file. Get a page. That's it. Copy a folder, get a component. The admin panel reads your schema and builds itself — nothing to configure, nothing to install, nothing to update at 2am.</p><p><strong>Structure is yours. Content is theirs. Nothing breaks.</strong></p>"
   -
     id: scope
     type: callout
@@ -60,17 +63,17 @@ blocks:
         -
           title: 'Schema-driven panel'
           body: 'The admin builds itself from each component schema.'
-          chips: 'schema.yml'
+          chips: schema.yml
           color: sky
         -
-          title: 'Components'
+          title: Components
           body: 'Copy a folder, get a section. No registration step.'
           chips: 'schema + twig'
           color: peach
         -
           title: 'Cloudflare Access'
           body: 'No passwords to lose — log in with your team email.'
-          chips: 'zero-trust'
+          chips: zero-trust
           color: mint
         -
           title: 'Media in git — or R2'
@@ -78,17 +81,17 @@ blocks:
           chips: 'git, r2, webp'
           color: lemon
         -
-          title: 'Revisions'
+          title: Revisions
           body: 'Every save keeps a version you can restore.'
-          chips: 'restore'
+          chips: restore
           color: rose
         -
-          title: 'Forms'
+          title: Forms
           body: 'CSRF, honeypot, optional Turnstile. Stored and mailed.'
-          chips: 'honeypot'
+          chips: honeypot
           color: lime
         -
-          title: 'Multilingual'
+          title: Multilingual
           body: 'Per-language slugs: /contact and /el/epikoinonia.'
           chips: 'el, en'
           color: lilac
