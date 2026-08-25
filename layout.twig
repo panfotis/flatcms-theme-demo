@@ -3,7 +3,7 @@
 <head>
 {# The engine's shared head: SEO, og, hreflang, the asset pipeline — a tag
    added there reaches every page of every layout, this one included. #}
-{% include 'head.twig' %}
+{% include ['head.twig', '@flatcms/head.twig'] %}
 </head>
 <body>
 {# The header and the footer are content, not markup: `_header.yml` and
